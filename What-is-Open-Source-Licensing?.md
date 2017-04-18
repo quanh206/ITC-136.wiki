@@ -2,7 +2,7 @@
 
 Grants permissions to any person who would want a copy of your software and associated document files. That person is allowed to sell, copy, distribute, modify, publish and use those software without any limitations. However, the owner of those softwares is not liable for any claims, damages or other liability that has to do with those softwares.
 
-Example of actual License
+Example of actual License:
 
 MIT License
 
