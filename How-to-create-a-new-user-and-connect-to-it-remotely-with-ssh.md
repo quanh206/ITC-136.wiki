@@ -1,7 +1,7 @@
-1.Sudo adduser username
-2.Enter password
-3.Reenter password
-Fill out the info
-4.ssh username@ipaddress
-5.Yes
-6.Enter password to login
+1. Sudo adduser username
+1. Enter password
+1. Reenter password
+1. Fill out the info
+1. ssh username@ipaddress
+1. Yes
+1. Enter password to login
